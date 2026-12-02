@@ -1,0 +1,39 @@
+{
+  "dataset_version": "team-camera1-calibration-v1",
+  "split": "calibration",
+  "consent_obtained": false,
+  "enrollment_disjoint": false,
+  "samples": [
+    {
+      "id": "registered-session-2-front",
+      "person_id": "participant-A",
+      "session_id": "capture-2026-11-07-a",
+      "user_id": 1,
+      "path": "../evaluation-private/A-session2.jpg",
+      "conditions": {
+        "camera": "actual-camera-model",
+        "yaw": 0,
+        "pitch": 0,
+        "roll": 0,
+        "angle_source": "controlled_fixture",
+        "distance_m": 1.0,
+        "lighting": "normal"
+      }
+    },
+    {
+      "id": "unknown-session-1",
+      "person_id": "participant-U1",
+      "session_id": "capture-2026-11-07-b",
+      "user_id": 0,
+      "path": "../evaluation-private/U1-session1.mp4",
+      "timestamp_ms": 2000,
+      "conditions": {
+        "camera": "actual-camera-model",
+        "yaw": 20,
+        "angle_source": "human_estimate",
+        "distance_m": 1.5,
+        "lighting": "low"
+      }
+    }
+  ]
+}

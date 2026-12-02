@@ -1,0 +1,22 @@
+{
+  "dataset_version": "manual-event-trial-v1",
+  "consent_obtained": false,
+  "exposures": [
+    {
+      "person_id": "participant-A",
+      "session_id": "replace-with-session-uuid-from-event-details",
+      "registered": true,
+      "visible_at": "2026-11-07T04:00:00.000Z",
+      "last_visible_at": "2026-11-07T04:00:10.000Z",
+      "track_ids": [1]
+    },
+    {
+      "person_id": "participant-U1",
+      "session_id": "replace-with-session-uuid-from-event-details",
+      "registered": false,
+      "visible_at": "2026-11-07T04:00:20.000Z",
+      "last_visible_at": "2026-11-07T04:00:25.000Z",
+      "track_ids": []
+    }
+  ]
+}
